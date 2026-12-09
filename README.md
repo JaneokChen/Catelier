@@ -1,3 +1,5 @@
+[简体中文](README.md) | [English](README.en.md)
+
 # Catelier · AI 图片编辑器
 
 > 一个基于 Next.js 14 与 Fabric.js 的在线图片编辑器，支持文本、形状、图片、自由绘制、滤镜处理，以及通过 Replicate 进行 AI 文生图。
