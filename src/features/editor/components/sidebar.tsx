@@ -23,7 +23,7 @@ interface SidebarProps {
 export const Sidebar = ({ activeTool, onChangeActiveTool }: SidebarProps) => {
   return (
     <nav className="bg-white flex flex-col w-[100px] h-full border-r overflow-y-auto">
-      <ul className="flex flex-col">
+      <ul className="flex min-h-full flex-col justify-evenly">
         <SidebarItem
           icon={LayoutTemplate}
           label="Design"
