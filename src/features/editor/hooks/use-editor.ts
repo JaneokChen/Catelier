@@ -739,7 +739,7 @@ export const useEditor = ({ clearSelectionCallback }: EditorHookProps) => {
         width: 900,
         height: 1200,
         name: "clip",
-        fill: "blue",
+        fill: "#ffffff",
         selectable: false,
         hasControls: false,
         shadow: new fabric.Shadow({
